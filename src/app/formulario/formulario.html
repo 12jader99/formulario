@@ -1,0 +1,15 @@
+<h1>Formulario de usuario</h1>
+<form (ngSubmit)="guardar()">
+  <label>Nombre completo</label>
+  <input [(ngModel)]="nombre" name="nombre" placeholder="Escribe el nombre completo" required />
+
+  <label>Rol o tipo de usuario</label>
+  <input [(ngModel)]="rol" name="rol" placeholder="Escribe el rol" />
+
+  <label>
+    <input type="checkbox" [(ngModel)]="estado" name="estado" /> Activo
+  </label>
+
+  <button type="submit">Guardar</button>
+  <button type="button" (click)="cancelar()">Cancelar</button>
+</form>

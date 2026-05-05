@@ -1,0 +1,14 @@
+<h1>Login</h1>
+<form (ngSubmit)="iniciarSecion()">
+  <label>Correo</label>
+  <input [(ngModel)]="email" name="email" placeholder="Escribe tu correo" required />
+
+  <label>Contraseña</label>
+  <input type="password" [(ngModel)]="password" name="password" placeholder="Escribe tu contraseña" required />
+
+  <label>Confirmación de contraseña</label>
+  <input type="password" [(ngModel)]="confirmPassword" name="confirmPassword" placeholder="Confirma la contraseña" required />
+
+  <button type="submit">Iniciar sesión</button>
+</form>
+
